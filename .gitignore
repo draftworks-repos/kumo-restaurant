@@ -1,3 +1,5 @@
 /.aistudio/
 /.env.example
 /README.md
+/dist
+/node_modules
