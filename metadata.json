@@ -1,0 +1,6 @@
+{
+  "name": "Kumo — Japanese Sushi Restaurant",
+  "description": "Contemporary Japanese sushi dining, omakase experiences, sake pairings, and handcrafted rolls in a serene porcelain-and-indigo setting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
